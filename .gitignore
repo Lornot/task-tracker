@@ -1,0 +1,70 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# Angular build outputs
+dist/
+dist-ssr/
+tmp/
+temp/
+.out/
+out-tsc/
+
+# Angular CLI cache
+.angular/cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment files (keep local secrets out of git)
+*.local
+*.env
+*.env.*.local
+.env
+.env.*  # if you generate per-env files
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.swm
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage / reports
+coverage/
+.nyc_output/
+
+# Misc caches
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# Sass/compiled css maps
+*.css.map
+*.sass-cache/
+
+# Firebase/Tools (if used)
+.firebase/
+.firebaserc
+
+# StackBlitz / WebContainers (if generated)
+.webcontainer/
+
+# Lockfiles: keep exactly one, ignore others if switching PMs
+# If you want to enforce npm lockfile, keep package-lock.json tracked and ignore others:
+# yarn.lock
+# pnpm-lock.yaml
