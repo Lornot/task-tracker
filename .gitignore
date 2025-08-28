@@ -53,18 +53,5 @@ coverage/
 .eslintcache
 .stylelintcache
 
-# Sass/compiled css maps
-*.css.map
-*.sass-cache/
-
-# Firebase/Tools (if used)
-.firebase/
-.firebaserc
-
 # StackBlitz / WebContainers (if generated)
 .webcontainer/
-
-# Lockfiles: keep exactly one, ignore others if switching PMs
-# If you want to enforce npm lockfile, keep package-lock.json tracked and ignore others:
-# yarn.lock
-# pnpm-lock.yaml
